@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Генератор случайных цитат</title>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Генератор случайных цитат</h1>
+
+    <section class="card">
+      <h2>Цитата дня</h2>
+      <p id="day-text">Загрузка…</p>
+      <p id="day-author" class="author"></p>
+    </section>
+
+    <section class="card">
+      <label for="category">Категория</label>
+      <select id="category">
+        <option value="all">Все</option>
+        <option value="motivation">Мотивация</option>
+        <option value="love">Любовь</option>
+        <option value="life">Жизнь</option>
+        <option value="success">Успех</option>
+        <option value="philosophy">Философия</option>
+      </select>
+      <figure aria-live="polite">
+        <p id="quote-text">Загрузка…</p>
+        <p id="quote-author" class="author">—</p>
+      </figure>
+      <button id="btn" type="button">Новая цитата</button>
+      <div class="row">
+        <button id="save" type="button">В избранное</button>
+        <button id="copy" type="button">Копировать</button>
+        <a id="telegram" target="_blank" rel="noopener">Telegram</a>
+        <a id="whatsapp" target="_blank" rel="noopener">WhatsApp</a>
+        <a id="twitter" target="_blank" rel="noopener">X</a>
+      </div>
+      <p id="status" role="status"></p>
+    </section>
+
+    <section class="card">
+      <h2>Поиск цитат</h2>
+      <input id="search" type="search" placeholder="Автор или слово, например Einstein" aria-label="Поиск по автору или слову">
+      <p id="search-info"></p>
+      <ul id="results"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Избранное</h2>
+      <ul id="favorites"></ul>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

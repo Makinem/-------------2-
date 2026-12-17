@@ -1,0 +1,187 @@
+:root {
+  --ink: #1d2433;
+  --paper: #ffffff;
+  --bg: #1f4e5f;
+  --accent: #f2b134;
+  --line: #d8dde3;
+  --error: #b3261e;
+
+  --radius: 12px;
+  --gap: 16px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  padding: 32px 16px;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: Literata, Georgia, serif;
+  line-height: 1.5;
+}
+
+main {
+  display: grid;
+  gap: var(--gap);
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin-bottom: 8px;
+  color: var(--paper);
+  font-size: 1.75rem;
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 12px;
+  color: var(--bg);
+  font-size: 1.15rem;
+}
+
+p {
+  overflow-wrap: anywhere;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.card {
+  min-width: 0;
+  padding: 28px;
+  background: var(--paper);
+  border-radius: var(--radius);
+}
+
+figure {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+  min-height: 180px;
+  padding: 24px 0;
+}
+
+#quote-text {
+  font-size: 1.6rem;
+  text-align: center;
+}
+
+.author {
+  margin-top: 8px;
+  text-align: right;
+  font-style: italic;
+}
+
+.error {
+  color: var(--error);
+}
+
+select,
+input,
+button,
+.row a {
+  padding: 10px 14px;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font: inherit;
+}
+
+select,
+input {
+  width: 100%;
+}
+
+button,
+.row a {
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  transition: border-color 0.2s;
+}
+
+button:hover,
+.row a:hover {
+  border-color: var(--bg);
+}
+
+#btn {
+  width: 100%;
+  background: var(--accent);
+  border-color: var(--accent);
+  font-weight: 600;
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 8px;
+  margin-top: 12px;
+}
+
+#status {
+  margin-top: 8px;
+  text-align: center;
+}
+
+ul {
+  list-style: none;
+}
+
+#search-info {
+  margin-top: 8px;
+}
+
+li {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+li:last-child {
+  border-bottom: none;
+}
+
+li button {
+  margin-top: 8px;
+  padding: 4px 12px;
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  h1 {
+    font-size: 1.4rem;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  #quote-text {
+    font-size: 1.3rem;
+  }
+}
